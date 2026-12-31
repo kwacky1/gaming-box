@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T06:09:35.687Z",
+  "updatedAt": "2026-12-31T12:07:59.143Z",
   "games": [
     {
       "name": "JOHN GLEEP",
-      "playtimeRecent": 622,
-      "playtimeForever": 622,
+      "playtimeRecent": 647,
+      "playtimeForever": 647,
       "platform": "steam"
     },
     {
