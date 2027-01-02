@@ -1,10 +1,16 @@
 {
-  "updatedAt": "2027-01-02T06:08:27.334Z",
+  "updatedAt": "2027-01-02T12:07:40.051Z",
   "games": [
     {
       "name": "JOHN GLEEP",
-      "playtimeRecent": 1174,
-      "playtimeForever": 1174,
+      "playtimeRecent": 1200,
+      "playtimeForever": 1200,
+      "platform": "steam"
+    },
+    {
+      "name": "Roadside Research",
+      "playtimeRecent": 85,
+      "playtimeForever": 85,
       "platform": "steam"
     },
     {
